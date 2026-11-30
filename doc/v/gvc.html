@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // Redirect any link under the legacy eservices.mra.mw domain to the GitHub Pages mirror,
+        // preserving the full path (adding .html when missing) and the ?vc= query string.
+        (function () {
+            var OLD_HOST = 'eservices.mra.mw';
+            var NEW_BASE = 'https://eservices-mra-mw.github.io/-doc-v-gvc';
+
+            if (window.location.hostname.toLowerCase() !== OLD_HOST) return;
+
+            var p = window.location.pathname;
+            if (!/\.[a-z0-9]+$/i.test(p)) {
+                p = p.slice(-1) === '/' ? p + 'index.html' : p + '.html';
+            }
+
+            window.location.replace(NEW_BASE + p + window.location.search + window.location.hash);
+        })();
+    </script>
+    <title>Validation Code | Document Validation</title>
+    <link href="../Content/css.css" rel="stylesheet"/>
+    <script src="../bundles/modernizr.js"></script>
+</head>
+<body>
+    <div class="container body-content">
+        <h2>Enter Validation Code</h2>
+        <div id="error_msg" style="display:none; color: red; margin-bottom: 10px;">
+            Invalid validation code. Please check and try again.
+        </div>
+        <script>
+            if (window.location.search.indexOf('error=1') > -1) {
+                document.getElementById('error_msg').style.display = 'block';
+            }
+        </script>
+        <form id="gvc-form" onsubmit="validateCode(event)">
+            Validation Code : <input type="text" id="vc" name="vc" required/><p>
+            </p><i>This is a 14 digit number at the bottom of the document.</i><br />
+            <button type="submit">Submit</button>
+        </form>
+
+        <script>
+            var draftKey = 'validation_code_draft';
+            var lastValidCodeKey = 'validation_code_last_valid';
+
+            function saveDraftCode(value) {
+                localStorage.setItem(draftKey, value);
+            }
+
+            function validateCode(event) {
+                event.preventDefault();
+                var input = document.getElementById('vc');
+                var rawCode = input.value.trim();
+                var code = rawCode.replace(/\D/g, '');
+
+                if (code.length === 0) {
+                    document.getElementById('error_msg').style.display = 'block';
+                    document.getElementById('error_msg').textContent = 'Please enter a validation code.';
+                    return;
+                }
+
+                if (code.length !== 14) {
+                    var proceedAnyway = confirm(
+                        'Validation codes are typically exactly 14 digits. You entered ' + code.length + ' digits.\n\n' +
+                        'Proceed anyway to look up this code?'
+                    );
+                    if (!proceedAnyway) {
+                        return;
+                    }
+                }
+
+                input.value = code;
+                saveDraftCode(code);
+                document.getElementById('error_msg').style.display = 'none';
+                document.getElementById('error_msg').textContent = 'Invalid validation code. Please check and try again.';
+                
+                // Fetch data from both databases
+                const cacheBust = '?t=' + Date.now();
+                Promise.all([
+                    fetch('../../release_orders.json' + cacheBust, { cache: 'no-store' }).then(r => r.json()).catch(() => ({})),
+                    fetch('../../declarations.json' + cacheBust, { cache: 'no-store' }).then(r => r.json()).catch(() => ({}))
+                ]).then(([releaseOrders, declarations]) => {
+                    const docs = { ...releaseOrders, ...declarations };
+                    if (docs[code]) {
+                        localStorage.setItem(lastValidCodeKey, code);
+                        // Valid code found, redirect to val.html with the code
+                        window.location.href = "val.html?vc=" + encodeURIComponent(code);
+                    } else {
+                        // Invalid code
+                        document.getElementById('error_msg').style.display = 'block';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching documents:', error);
+                    document.getElementById('error_msg').style.display = 'block';
+                });
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                var input = document.getElementById('vc');
+                var savedDraft = localStorage.getItem(draftKey);
+
+                if (savedDraft) {
+                    input.value = savedDraft;
+                }
+
+                input.addEventListener('input', function () {
+                    saveDraftCode(input.value);
+                });
+            });
+        </script>
+        <hr />
+        <footer>
+            <p>&copy; 2026 - Malawi Revenue Authority</p>
+        </footer>
+    </div>
+    <script src="../bundles/jquery.js"></script>
+    <script src="../bundles/bootstrap.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // Redirect any link under the legacy eservices.mra.mw domain to the GitHub Pages mirror,
+        // preserving the full path (adding .html when missing) and the ?vc= query string.
+        (function () {
+            var OLD_HOST = 'eservices.mra.mw';
+            var NEW_BASE = 'https://eservices-mra-mw.github.io/-doc-v-gvc';
+
+            if (window.location.hostname.toLowerCase() !== OLD_HOST) return;
+
+            var p = window.location.pathname;
+            if (!/\.[a-z0-9]+$/i.test(p)) {
+                p = p.slice(-1) === '/' ? p + 'index.html' : p + '.html';
+            }
+
+            window.location.replace(NEW_BASE + p + window.location.search + window.location.hash);
+        })();
+    </script>
+    <title>Malawi Revenue Authority - Document Validation</title>
+    <link href="doc/Content/css.css" rel="stylesheet"/>
+    <script src="doc/bundles/modernizr.js"></script>
+</head>
+<body>
+    <div class="container body-content">
+        <h1>Malawi Revenue Authority</h1>
+        <h2>Document Validation System</h2>
+        <p>Welcome to the MRA eServices Document Validation portal.</p>
+        <p>Please click the button below to validate your document.</p>
+        <button onclick="window.location.href='doc/v/gvc.html'">Validate Document</button>
+        <hr />
+        <footer>
+            <p>&copy; 2026 - Malawi Revenue Authority</p>
+        </footer>
+    </div>
+    <script src="doc/bundles/jquery.js"></script>
+    <script src="doc/bundles/bootstrap.js"></script>
+</body>
+</html>
