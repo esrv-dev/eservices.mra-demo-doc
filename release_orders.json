@@ -2968,5 +2968,16 @@
         "declarant": "CA25647",
         "items": "1",
         "taxes": "3835936.99"
+    },
+    "60262688303125": {
+        "code": "60262688303125",
+        "title": "Release Order",
+        "tpin": "30801577",
+        "importer": "MR KALENGA MOSES\r\nP.O. BOX 136, KASUNGU\r\nMALAWI",
+        "office": "SONGWE BORDER",
+        "reference": "C 40024 of 25/09/2026",
+        "declarant": "CA25250",
+        "items": "1",
+        "taxes": "6183906.00"
     }
 }
