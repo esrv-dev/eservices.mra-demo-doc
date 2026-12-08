@@ -3792,5 +3792,19 @@
         "total packages": "1",
         "consignment value": "USD 2839.00",
         "taxes": "6233906.00"
+    },
+    "70266923789224": {
+        "code": "70266923789224",
+        "document title": "Customs and Excise\r\nDeclaration (Form 12)",
+        "tpin": "72673345",
+        "importer/consignee": "MWAI NTAUKIRA\r\nP.O BOX 1435 ZOMBA\r\nMALAWI",
+        "clearance office": "SONGWE BORDER",
+        "registration reference": "C 40060 of 2026/08/17",
+        "declarant code": "CA25349",
+        "declarant name": "KAPEMBA CUSTOMS CLEARING AND LOGISTICS\r\nP.O. BOX 1\r\nSONGWE",
+        "total items": "1",
+        "total packages": "1",
+        "consignment value": "USD 5523.00",
+        "taxes": "10428060.51"
     }
 }

@@ -2979,5 +2979,16 @@
         "declarant": "CA25250",
         "items": "1",
         "taxes": "6183906.00"
+    },
+    "60263157188701": {
+        "code": "60263157188701",
+        "title": "Release Order",
+        "tpin": "72673345",
+        "importer": "MWAI NTAUKIRA\r\nP.O BOX 1435 ZOMBA\r\nMALAWI",
+        "office": "SONGWE BORDER",
+        "reference": "C 40060 of 17/08/2026",
+        "declarant": "CA25349",
+        "items": "1",
+        "taxes": "10378060.51"
     }
 }
