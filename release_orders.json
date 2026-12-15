@@ -2990,5 +2990,16 @@
         "declarant": "CA25349",
         "items": "1",
         "taxes": "10378060.51"
+    },
+    "60263157190812": {
+        "code": "60263157190812",
+        "title": "Release Order",
+        "tpin": "72673345",
+        "importer": "CHIBONO CLUB\r\nP.O. BOX 13\r\nMPHEREMBE",
+        "office": "SONGWE BORDER",
+        "reference": "C 24060 of 30/09/2026",
+        "declarant": "CA25479",
+        "items": "1",
+        "taxes": "2712803.67"
     }
 }
