@@ -3820,5 +3820,19 @@
         "total packages": "1",
         "consignment value": "USD 1400.00",
         "taxes": "2762803.67"
+    },
+    "70267924800685": {
+        "code": "70267924800685",
+        "document title": "Customs and Excise\r\nDeclaration (Form 12)",
+        "tpin": "70735003",
+        "importer/consignee": "DALITSO KAJOMBO\r\nFDH BANK MZUZU P.O BOX 402 MZUZU\r\nMALAWI",
+        "clearance office": "SONGWE BORDER",
+        "registration reference": "C 24060 of 2026/08/27",
+        "declarant code": "CA25480",
+        "declarant name": "KAPEMBA CUSTOMS CLEARING AND LOGISTICS\r\nP.O. BOX 1\r\nSONGWE",
+        "total items": "1",
+        "total packages": "1",
+        "consignment value": "EUR 3500.00",
+        "taxes": "7737412.14"
     }
 }
