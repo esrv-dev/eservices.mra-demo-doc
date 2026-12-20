@@ -3012,5 +3012,16 @@
         "declarant": "CA25480",
         "items": "1",
         "taxes": "7687412.14"
+    },
+    "60265003843557": {
+        "code": "60265003843557",
+        "title": "Release Order",
+        "tpin": "43197582",
+        "importer": "The Registered Trustees of Fransalian society\r\nP.O. Box 47, Livingstonia\r\nRumphi, Malawi",
+        "office": "SONGWE BORDER",
+        "reference": "C 28332 of 03/09/2026",
+        "declarant": "CA25719",
+        "items": "1",
+        "taxes": "22704701.67"
     }
 }
