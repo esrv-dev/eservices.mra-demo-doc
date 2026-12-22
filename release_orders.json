@@ -3023,5 +3023,16 @@
         "declarant": "CA25719",
         "items": "1",
         "taxes": "22704701.67"
+    },
+    "60266839237092": {
+        "code": "60266839237092",
+        "title": "Release Order",
+        "tpin": "70985626",
+        "importer": "KAMU KAWAZAMAWE CHIRAMBO\r\nP.O. BOX 265, BOLERO\r\nRUMPHI",
+        "office": "SONGWE BORDER",
+        "reference": "C 42717 of 16/10/2026",
+        "declarant": "CA25952",
+        "items": "1",
+        "taxes": "2651133.81"
     }
 }

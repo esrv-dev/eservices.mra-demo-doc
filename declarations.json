@@ -3848,5 +3848,19 @@
         "total packages": "1",
         "consignment value": "USD 13000.00",
         "taxes": "22754701.67"
+    },
+    "70265840609083": {
+        "code": "70265840609083",
+        "document title": "Customs and Excise\r\nDeclaration (Form 12)",
+        "tpin": "70985626",
+        "importer/consignee": "KAMU KAWAZAMAWE CHIRAMBO\r\nP.O. BOX 265, BOLERO\r\nRUMPHI",
+        "clearance office": "SONGWE BORDER",
+        "registration reference": "C 42717 of 2026/10/16",
+        "declarant code": "CA25952",
+        "declarant name": "A & F FREIGHT\r\nP O BOX 379\r\nMZUZU",
+        "total items": "1",
+        "total packages": "3",
+        "consignment value": "USD 2930.00",
+        "taxes": "2701133.81"
     }
 }
