@@ -3862,5 +3862,19 @@
         "total packages": "3",
         "consignment value": "USD 2930.00",
         "taxes": "2701133.81"
+    },
+    "70265526830091": {
+        "code": "70265526830091",
+        "document title": "Customs and Excise\r\nDeclaration (Form 12)",
+        "tpin": "70735003",
+        "importer/consignee": "LIMBA CLUB\r\nP.O BOX 44 ENGUCWINE\r\nMZIMBA",
+        "clearance office": "SONGWE BORDER",
+        "registration reference": "C 26199 of 2026/10/07",
+        "declarant code": "CA25196",
+        "declarant name": "KAPEMBA CUSTOMS CLEARING AND LOGISTICS\r\nP.O BOX 1\r\nSONGWE",
+        "total items": "1",
+        "total packages": "150",
+        "consignment value": "USD 2840.00",
+        "taxes": "2339358.38"
     }
 }
